@@ -1,3 +1,5 @@
 # Travaux de BAKI
 ## Remarques:
-1. La problématique de ce papier 
+* La problématique de ce papier ..........
+* hhhhhhhhhhhhhhhhhh
+* hhhhhhhhhhhhhh
